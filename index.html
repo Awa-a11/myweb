@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <!-- Lets the page show special characters like the degree sign -->
+    <meta charset="UTF-8">
+    <!-- Makes the page fit phone screens -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- The text in the browser tab -->
+    <title>Weather Right Now</title>
+    <!-- Link the shared stylesheet -->
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <!-- Menu that links the two pages together -->
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+    </nav>
+
+    <main>
+      <h1>Weather Right Now</h1>
+      <!-- An empty box. script.js fills it with the weather. -->
+      <p id="weather" class="weather-box">Loading the weather...</p>
+      <!-- Open-Meteo asks every site that uses its data to credit it -->
+      <p class="credit">Weather data by <a href="https://open-meteo.com/">Open-Meteo.com</a></p>
+    </main>
+
+    <!-- Load the JavaScript last, so the weather box exists before it runs -->
+    <script src="script.js"></script>
+  </body>
+</html>

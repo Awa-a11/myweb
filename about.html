@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <!-- Lets the page show special characters -->
+    <meta charset="UTF-8">
+    <!-- Makes the page fit phone screens -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- The text in the browser tab -->
+    <title>About This Site</title>
+    <!-- The same stylesheet as the home page -->
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <!-- The same menu as the home page -->
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+    </nav>
+
+    <main>
+      <h1>About This Site</h1>
+      <!-- CHANGE: replace YOUR NAME with your own name -->
+      <p>This site was made by Awa Diomande for Lab Assignment 20.</p>
+      <p>The home page shows live weather from the Open-Meteo API, a free weather service that needs no sign-up or key.</p>
+      <h2>How it works</h2>
+      <ol>
+        <li>The page asks the API for the weather using a web address.</li>
+        <li>The API answers with JSON.</li>
+        <li>The JavaScript reads the values it needs and puts them on the page.</li>
+      </ol>
+    </main>
+  </body>
+</html>

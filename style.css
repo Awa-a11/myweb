@@ -1,0 +1,44 @@
+/* Shared styles for both pages */
+
+/* The whole page */
+body {
+  margin: 0;                       /* Remove the browser's default gap */
+  font-family: Arial, sans-serif;  /* The typeface for all text */
+  background: #eaf2f8;             /* Pale sky blue */
+  color: #14213d;                  /* Dark navy text */
+}
+
+/* The menu bar at the top */
+nav {
+  background: #14213d;  /* Dark navy bar */
+  padding: 16px 24px;   /* Space inside the bar */
+}
+
+/* The links in the menu */
+nav a {
+  color: #f2a93b;          /* Sunny yellow links */
+  margin-right: 24px;      /* Space between the links */
+  text-decoration: none;   /* No underline */
+  font-weight: bold;       /* Bold links */
+}
+
+/* The main content area */
+main {
+  max-width: 640px;  /* Keep lines short and easy to read */
+  margin: 0 auto;    /* Centre it on the page */
+  padding: 24px;     /* Space around the content */
+}
+
+/* The box that shows the weather */
+.weather-box {
+  background: #ffffff;   /* White card */
+  border-radius: 12px;   /* Rounded corners */
+  padding: 24px;         /* Space inside the card */
+  font-size: 24px;       /* Big, easy-to-read text */
+}
+
+/* The small credit line under the weather */
+.credit {
+  font-size: 14px;  /* Smaller text */
+  color: #4a5568;   /* Softer grey */
+}
